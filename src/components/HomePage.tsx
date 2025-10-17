@@ -426,7 +426,7 @@ export function Testimonials() {
             >
               {/* Quote Icon */}
               <div className="absolute top-4 right-4 text-blue-200 dark:text-blue-800 text-4xl opacity-20 group-hover:opacity-40 transition-opacity duration-300">
-                "
+                &ldquo;
               </div>
               
               <div className="flex items-center mb-4">
@@ -443,7 +443,7 @@ export function Testimonials() {
               </div>
               
               <p className="text-gray-700 dark:text-gray-300 mb-4 italic relative z-10">
-                "{testimonial.quote}"
+                &ldquo;{testimonial.quote}&rdquo;
               </p>
               
               <div className="text-sm relative z-10">
